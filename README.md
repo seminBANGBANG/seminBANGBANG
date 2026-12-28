@@ -2,10 +2,14 @@
 
 데이터의 집계 기준과 품질을 먼저 확인하고, 분석 결과를 검증 가능한 의사결정으로 연결하는 데이터 분석가를 지향합니다. 제품·비즈니스 분석을 중심으로 금융·공공 데이터에도 관심이 있습니다.
 
-## 공개 작업
+## 공개 학습 기록
 
 - [Product Data Analytics Learning](https://github.com/seminBANGBANG/Product-Data-Analytics-Learning): 이벤트 로그, 지표, 퍼널, 코호트, RFM을 학습하고 분석 기준을 문서화합니다.
-- [PostgreSQL SQL Portfolio](https://github.com/bangsemin/sql-portfolio-postgresql): 주문·상품 예제에서 데이터 구조 확인, 조인, 집계, 품질 점검을 SQL과 분석 노트로 기록했습니다. 기존 `bangsemin` 계정의 공개 작업입니다.
+- [PostgreSQL SQL 연습](https://github.com/bangsemin/sql-portfolio-postgresql): 주문·상품 예제로 데이터 구조 확인, 조인, 집계, 품질 점검을 연습한 기존 `bangsemin` 계정의 기록입니다.
+
+## 포트폴리오 준비
+
+서울 버스 수요·공급 분석, 채용 플랫폼 지원 성과 분석, 공유오피스 체험 고객 분석 등 실제 수행한 프로젝트의 자료와 기여 범위를 확인하고 있습니다. 공개 가능한 결과와 재현 경로가 정리된 사례부터 소개하겠습니다.
 
 ## 작업 방식
 
